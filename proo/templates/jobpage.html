@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">        
+<head>      
+    {% include 'bootstrap.html' %}
+    <title>{{job.title}} - Sharma Careers</title>
+</head>
+<body>
+    {% include 'nav.html' %}
+    {% include 'banner.html' %}
+    
+    <div class="container ">
+        <h1 class="text-center mb-2  mb-4">sharma careers</h1>
+        <h3> class="mb-3">{{job.title}}</h3>
+        
+        <p class="card-text">{{job.location}}</p>
+                    
+        <h3 class="mb-2">💰 Salary</h5>
+        <p class="card-text">{{job.currency}} {{job.salary}}</p>
+        <h5 class="card-title">📋 Requirements</h5>
+        <p class="mb-2">{{job.requirements }}</p>
+         <h5 class="mb-2">📄 Responsibilities</h5> 
+        <p class="mb-4">{{job.responsibilities }}</p>
+        
+        <div class="text-center mt-4">
+            <a href="/" class="btn btn-secondary btn-lg me-3">← Back to Jobs</a>
+            <a href="/job/{{job.id}}/apply" class="btn btn-primary btn-lg">Apply Now 🚀</a>
+        </div>
+    </div>
+    
+    {% include 'footer.html' %}
+</body>
+</html>
